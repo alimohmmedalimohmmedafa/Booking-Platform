@@ -24,6 +24,7 @@ This system provides a complete digital solution that:
 - **Provides role-based access** for patients, doctors, receptionists, and admins
 - **Ensures data consistency** with centralized database management
 
+## The Demo link :- https://drive.google.com/file/d/1iZZW_TghG0hnMhUagq8sXwAiF2NLSugx/view?usp=drive_link
 ## 🛠️ Technologies Used
 
 ### Backend
