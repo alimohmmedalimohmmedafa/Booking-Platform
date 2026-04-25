@@ -160,16 +160,11 @@ resources/views/
 - **Payment Processing** - Multiple payment options with confirmation
 - **Queue Notifications** - Real-time queue position updates
 
-### Doctor Features
-- **Schedule Management** - Set availability and working hours
-- **Appointment Overview** - View daily/weekly appointments
-- **Patient Queue** - Monitor patient flow and waiting times
-- **Prescription Management** - Digital prescription creation
+
 
 ### Administrator Features
 - **User Management** - Manage all system users
-- **System Analytics** - Comprehensive reporting and insights
-- **Schedule Oversight** - Monitor all doctor schedules
+- - **Schedule Management** - Set availability and working hours
 - **Booking Control** - Override and manage appointments system-wide
 
 ### System Features
@@ -197,12 +192,7 @@ resources/views/
 - **Docker Support** - Containerized deployment
 - **CI/CD Pipeline** - Automated deployment workflows
 
-## 📞 Support
 
-For technical support or questions:
-- Create an issue in the GitHub repository
-- Review the documentation for common solutions
-- Check the FAQ section for quick answers
 
 ## 📄 License
 
